@@ -14,7 +14,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="20dp"
         android:layout_marginTop="24dp"
-        android:text="Top Gainers"
+        android:text="@string/TopGainers"
         android:textAppearance="?attr/textAppearanceHeadlineMedium"
         android:textStyle="bold"
         app:layout_constraintTop_toTopOf="parent"

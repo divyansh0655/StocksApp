@@ -2,4 +2,30 @@
     <string name="app_name">Stocks App</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="stocks">Stocks</string>
+    <string name="TopGainers">Top Gainers</string>
+    <string name="ViewAll">View All</string>
+    <string name="TopLosers">Top Losers</string>
+    <string name="StockDetails">Stock Details</string>
+    <string name="W1">1W</string>
+    <string name="M1">1M</string>
+    <string name="M3">3M</string>
+    <string name="M6">6M</string>
+    <string name="Y1">1Y</string>
+    <string name="About">About</string>
+    <string name="MarketCap">Market Cap</string>
+    <string name="PERatio">P/E Ratio</string>
+    <string name="Beta">Beta</string>
+    <string name="Week52">52 Week Low</string>
+    <string name="Yield">Div. Yield</string>
+    <string name="ProfitMargin">Profit Margin</string>
+    <string name="PrevClose">Prev Close</string>
+    <string name="Week52High">52 Week High</string>
+    <string name="WatchList">Add to Watchlist</string>
+    <string name="NewWatchList">New Watchlist Name</string>
+    <string name="Add">Add</string>
+    <string name="YourWatchList">Your Watchlists</string>
+    <string name="SaveSelection">Save Selection</string>
+    <string name="Watchlists">Watchlists</string>
+    <string name="NoWatchlist">No watchlists yet. Tap + to add one.</string>
 </resources>

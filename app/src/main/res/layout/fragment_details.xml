@@ -19,7 +19,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="Stock Details"
+            android:text="@string/StockDetails"
             android:textColor="@color/on_background"
             android:textSize="18sp"
             android:textStyle="bold"
@@ -150,27 +150,27 @@
                     <TextView
                         android:id="@+id/btn1W"
                         style="@style/TimePeriodButtonStyle"
-                        android:text="1W" />
+                        android:text="@string/W1" />
 
                     <TextView
                         android:id="@+id/btn1M"
                         style="@style/TimePeriodButtonStyle"
-                        android:text="1M" />
+                        android:text="@string/M1" />
 
                     <TextView
                         android:id="@+id/btn3M"
                         style="@style/TimePeriodButtonStyle"
-                        android:text="3M" />
+                        android:text="@string/M3" />
 
                     <TextView
                         android:id="@+id/btn6M"
                         style="@style/TimePeriodButtonStyle"
-                        android:text="6M" />
+                        android:text="@string/M6" />
 
                     <TextView
                         android:id="@+id/btn1Y"
                         style="@style/TimePeriodButtonStyle"
-                        android:text="1Y" />
+                        android:text="@string/Y1" />
                 </LinearLayout>
             </androidx.constraintlayout.widget.ConstraintLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -181,7 +181,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
-            android:text="About"
+            android:text="@string/About"
             android:textColor="@color/on_background"
             android:textSize="20sp"
             android:textStyle="bold"
@@ -260,7 +260,7 @@
                 <TextView
                     android:id="@+id/tvMarketCapLabel"
                     style="@style/StatLabelStyle"
-                    android:text="Market Cap"
+                    android:text="@string/MarketCap"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
 
@@ -275,7 +275,7 @@
                     android:id="@+id/tvPERatioLabel"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="P/E Ratio"
+                    android:text="@string/PERatio"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@id/tvMarketCapValue" />
 
@@ -290,7 +290,7 @@
                     android:id="@+id/tvBetaLabel"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="Beta"
+                    android:text="@string/Beta"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@id/tvPERatioValue" />
 
@@ -305,7 +305,7 @@
                     android:id="@+id/tv52WeekLowLabel"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="52 Week Low"
+                    android:text="@string/Week52"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@id/tvBetaValue" />
 
@@ -327,7 +327,7 @@
                 <TextView
                     android:id="@+id/tvDividendYieldLabel"
                     style="@style/StatLabelStyle"
-                    android:text="Div. Yield"
+                    android:text="@string/Yield"
                     app:layout_constraintStart_toStartOf="@id/guidelineVerticalCenter"
                     app:layout_constraintTop_toTopOf="parent" />
 
@@ -342,7 +342,7 @@
                     android:id="@+id/tvProfitMarginLabel"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="Profit Margin"
+                    android:text="@string/ProfitMargin"
                     app:layout_constraintStart_toStartOf="@id/guidelineVerticalCenter"
                     app:layout_constraintTop_toBottomOf="@id/tvDividendYieldValue" />
 
@@ -357,7 +357,7 @@
                     android:id="@+id/tvCurrentPriceStat"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="Prev Close"
+                    android:text="@string/PrevClose"
                     app:layout_constraintStart_toStartOf="@id/guidelineVerticalCenter"
                     app:layout_constraintTop_toBottomOf="@id/tvProfitMarginValue" />
 
@@ -372,7 +372,7 @@
                     android:id="@+id/tv52WeekHighLabel"
                     style="@style/StatLabelStyle"
                     android:layout_marginTop="20dp"
-                    android:text="52 Week High"
+                    android:text="@string/Week52High"
                     app:layout_constraintStart_toStartOf="@id/guidelineVerticalCenter"
                     app:layout_constraintTop_toBottomOf="@id/tvCurrentPriceValue" />
 
