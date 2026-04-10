@@ -15,6 +15,11 @@ A professional, high-performance Android application for tracking stocks and ETF
 *   **Offline-First Experience:** Robust caching of market data and watchlists using Room.
 *   **Modern Material UI:** Clean Material 3 design with smooth transitions, Jetpack Navigation and Lottie Animations.
 
+## ✨ Screenshots
+| | | |
+|---|---|---|
+| <img src="docs/images/Home.png" width="250"/> | <img src="docs/images/TopGainer.png" width="250"/> | <img src="docs/images/Details.png" width="250"/> |
+| <img src="docs/images/AddToWatchlist.png" width="250"/> | <img src="docs/images/Watchlist.png" width="250"/> | <img src="docs/images/User.png" width="250"/> |
 ## 🛠 Tech Stack
 
 *   **Architecture:** MVVM (Model-View-ViewModel) + Repository Pattern.
